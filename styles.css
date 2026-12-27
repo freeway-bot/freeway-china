@@ -44,6 +44,10 @@ article a { margin-top: auto }
 .freight { background: #103c2f; color: white; padding-block: 3.8rem }
 .freight p { color: #dae8e0 }
 .freight a { color: #abedc7; display: inline-block; margin-top: 1.5rem }
+.routes { padding: 0; list-style: none; margin: 1.25rem 0 0; font-size: .94rem }
+.routes li { border-bottom: 1px solid #ffffff30; padding: .42rem 0 }
+.routes a { margin: 0; font-weight: 450 }
+.routes a:first-child { color: white; font-weight: 700 }
 ol { padding-left: 1.5rem; margin-top: 1.5rem }
 li { padding-left: .5rem }
 li::marker { color: #a7ebc2; font-weight: 650 }

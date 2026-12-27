@@ -38,6 +38,17 @@ Share a sample, link or specification. We compare manufacturers, check minimum o
 
 You can request a quote for the UAE, Kazakhstan, Uzbekistan, Russia, the US, Australia or another destination. We check available routes for your goods and specify the delivery point and services included in the price.
 
+- **[Australia](https://freewaychina.com/en/freight/australia)** — [Sydney](https://freewaychina.com/en/freight/australia/sydney) · [Melbourne](https://freewaychina.com/en/freight/australia/melbourne)
+- **[Canada](https://freewaychina.com/en/freight/canada)** — [Toronto](https://freewaychina.com/en/freight/canada/toronto) · [Vancouver](https://freewaychina.com/en/freight/canada/vancouver)
+- **[Germany](https://freewaychina.com/en/freight/germany)** — [Berlin](https://freewaychina.com/en/freight/germany/berlin) · [Hamburg](https://freewaychina.com/en/freight/germany/hamburg)
+- **[Kazakhstan](https://freewaychina.com/en/freight/kazakhstan)** — [Almaty](https://freewaychina.com/en/freight/kazakhstan/almaty) · [Astana](https://freewaychina.com/en/freight/kazakhstan/astana)
+- **[Russia](https://freewaychina.com/en/freight/russia)** — [Moscow](https://freewaychina.com/en/freight/russia/moscow) · [Saint Petersburg](https://freewaychina.com/en/freight/russia/saint-petersburg)
+- **[South Africa](https://freewaychina.com/en/freight/south-africa)** — [Cape Town](https://freewaychina.com/en/freight/south-africa/cape-town) · [Johannesburg](https://freewaychina.com/en/freight/south-africa/johannesburg)
+- **[United Arab Emirates](https://freewaychina.com/en/freight/uae)** — [Dubai](https://freewaychina.com/en/freight/uae/dubai) · [Abu Dhabi](https://freewaychina.com/en/freight/uae/abu-dhabi)
+- **[United Kingdom](https://freewaychina.com/en/freight/united-kingdom)** — [London](https://freewaychina.com/en/freight/united-kingdom/london) · [Manchester](https://freewaychina.com/en/freight/united-kingdom/manchester)
+- **[United States](https://freewaychina.com/en/freight/usa)** — [Los Angeles](https://freewaychina.com/en/freight/usa/los-angeles) · [New York City](https://freewaychina.com/en/freight/usa/new-york)
+- **[Uzbekistan](https://freewaychina.com/en/freight/uzbekistan)** — [Tashkent](https://freewaychina.com/en/freight/uzbekistan/tashkent) · [Samarkand](https://freewaychina.com/en/freight/uzbekistan/samarkand)
+
 ## How we handle your order
 
 Our team at the Foshan office negotiates directly with factories, helping you avoid reseller markups when we purchase on your behalf. We receive orders from multiple suppliers at our own warehouse in China. When items can travel together, a single shipment can cut your freight costs.
@@ -70,4 +81,4 @@ Tell us the country and city of delivery. If you’ve already bought the goods, 
 
 ---
 
-[About us](https://freewaychina.com/en/about) · [Furniture catalogue (RU)](https://freewaychina.com/mebel/) · [Track a shipment](https://freewaychina.com/en/track) · [International parcels](https://freewaychina.com/en/worldwide) · [Contact us](https://freewaychina.com/en/contacts)
+[About us](https://freewaychina.com/en/about) · [Furniture catalogue (RU)](https://freewaychina.com/mebel/) · [Track a shipment](https://freewaychina.com/en/track) · [International parcels](https://freewaychina.com/en/worldwide) · [Buying from 1688 and Taobao](https://freewaychina.com/en/services/buyout) · [Contact us](https://freewaychina.com/en/contacts)

@@ -38,6 +38,17 @@
 
 Можно запросить расчёт для ОАЭ, Казахстана, Узбекистана, России, США, Австралии и других стран. Проверим, как доставить ваш груз по указанному адресу. В расчёте укажем точку доставки и перечислим услуги, которые входят в цену.
 
+- **[Австралия](https://freewaychina.com/freight/australia)** — [Сидней](https://freewaychina.com/freight/australia/sydney) · [Мельбурн](https://freewaychina.com/freight/australia/melbourne)
+- **[Великобритания](https://freewaychina.com/freight/united-kingdom)** — [Лондон](https://freewaychina.com/freight/united-kingdom/london) · [Манчестер](https://freewaychina.com/freight/united-kingdom/manchester)
+- **[Германия](https://freewaychina.com/freight/germany)** — [Берлин](https://freewaychina.com/freight/germany/berlin) · [Гамбург](https://freewaychina.com/freight/germany/hamburg)
+- **[Казахстан](https://freewaychina.com/freight/kazakhstan)** — [Алматы](https://freewaychina.com/freight/kazakhstan/almaty) · [Астана](https://freewaychina.com/freight/kazakhstan/astana)
+- **[Канада](https://freewaychina.com/freight/canada)** — [Торонто](https://freewaychina.com/freight/canada/toronto) · [Ванкувер](https://freewaychina.com/freight/canada/vancouver)
+- **[ОАЭ](https://freewaychina.com/freight/uae)** — [Дубай](https://freewaychina.com/freight/uae/dubai) · [Абу-Даби](https://freewaychina.com/freight/uae/abu-dhabi)
+- **[Россия](https://freewaychina.com/freight/russia)** — [Москва](https://freewaychina.com/freight/russia/moscow) · [Санкт-Петербург](https://freewaychina.com/freight/russia/saint-petersburg)
+- **[США](https://freewaychina.com/freight/usa)** — [Лос-Анджелес](https://freewaychina.com/freight/usa/los-angeles) · [Нью-Йорк](https://freewaychina.com/freight/usa/new-york)
+- **[Узбекистан](https://freewaychina.com/freight/uzbekistan)** — [Ташкент](https://freewaychina.com/freight/uzbekistan/tashkent) · [Самарканд](https://freewaychina.com/freight/uzbekistan/samarkand)
+- **[ЮАР](https://freewaychina.com/freight/south-africa)** — [Кейптаун](https://freewaychina.com/freight/south-africa/cape-town) · [Йоханнесбург](https://freewaychina.com/freight/south-africa/johannesburg)
+
 ## Как проходит заказ
 
 Менеджеры нашего офиса в Фошане договариваются о цене напрямую с фабриками. Так вы можете избежать наценок посредников при закупке. На собственном складе в Китае мы собираем заказы от разных поставщиков. Если товары можно перевозить вместе, одна отправка помогает сэкономить на доставке.
@@ -70,4 +81,4 @@
 
 ---
 
-[О компании](https://freewaychina.com/about) · [Каталог мебели](https://freewaychina.com/mebel/) · [Отследить груз](https://freewaychina.com/track) · [Международные посылки](https://freewaychina.com/worldwide) · [Контакты](https://freewaychina.com/contacts)
+[О компании](https://freewaychina.com/about) · [Каталог мебели](https://freewaychina.com/mebel/) · [Отследить груз](https://freewaychina.com/track) · [Международные посылки](https://freewaychina.com/worldwide) · [Выкуп с 1688 и Taobao](https://freewaychina.com/services/buyout) · [Контакты](https://freewaychina.com/contacts)
