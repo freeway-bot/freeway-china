@@ -27,7 +27,7 @@ header { justify-content: space-between; padding-block: 1.25rem; border-bottom: 
 nav { font-size: .9rem }
 nav a { color: var(--text); text-decoration: none; padding-block: .45rem }
 nav a[aria-current], nav a:hover { color: var(--green); text-decoration: underline; text-decoration-thickness: 2px }
-.hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 3%; padding-block: 3.5rem }
+.hero { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); align-items: center; gap: 3%; padding-block: 3.5rem }
 .location { display: flex; gap: .6rem; align-items: center; margin-bottom: 1.1rem; color: var(--green); font-weight: 680 }
 .location::before { content: ''; width: .55rem; height: .55rem; background: currentColor; border-radius: 50% }
 .intro { margin-block: 1.3rem 1.8rem; font-size: clamp(1.05rem, 1.6vw, 1.2rem) }
@@ -44,7 +44,7 @@ article a { margin-top: auto }
 .freight { background: #103c2f; color: white; padding-block: 3.8rem }
 .freight p { color: #dae8e0 }
 .freight a { color: #abedc7; display: inline-block; margin-top: 1.5rem }
-ol { padding-left: 1.5rem }
+ol { padding-left: 1.5rem; margin-top: 1.5rem }
 li { padding-left: .5rem }
 li::marker { color: #a7ebc2; font-weight: 650 }
 li + li { margin-top: 1.5rem }
