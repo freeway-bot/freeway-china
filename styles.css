@@ -1,0 +1,78 @@
+:root {
+  --ink: #162a21;
+  --text: #46564f;
+  --green: #0f6b47;
+  --line: #d7ddd6;
+  --paper: #fcfbf7;
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p, ol { margin: 0 }
+.wrap { width: min(1120px, 90%); margin-inline: auto }
+a { color: var(--green); font-weight: 650; text-underline-offset: .25em; text-decoration-thickness: 1px }
+a:hover { color: #093e2a; text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid #d38c24; outline-offset: 5px }
+p { color: var(--text); text-wrap: pretty }
+h1, h2, h3 { letter-spacing: -.035em; line-height: 1.15; text-wrap: balance }
+h1 { font-size: clamp(2.4rem, 5.2vw, 4.65rem); line-height: 1.04; letter-spacing: -.055em }
+h2 { font-size: clamp(1.75rem, 3.2vw, 2.45rem); margin-bottom: 1.6rem }
+h3 { font-size: 1.35rem; margin-bottom: .65rem }
+:lang(zh-Hans) :is(h1,h2,h3) { line-height: 1.3; letter-spacing: 0 }
+header, footer, nav, .actions, .contact { display: flex; align-items: center; flex-wrap: wrap; gap: 1.25rem }
+header { justify-content: space-between; padding-block: 1.25rem; border-bottom: 1px solid var(--line) }
+.brand { color: var(--ink); font-size: 1.4rem; letter-spacing: -.06em; font-weight: 820; text-decoration: none }
+.brand span { color: var(--green) }
+nav { font-size: .9rem }
+nav a { color: var(--text); text-decoration: none; padding-block: .45rem }
+nav a[aria-current], nav a:hover { color: var(--green); text-decoration: underline; text-decoration-thickness: 2px }
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 3%; padding-block: 3.5rem }
+.location { display: flex; gap: .6rem; align-items: center; margin-bottom: 1.1rem; color: var(--green); font-weight: 680 }
+.location::before { content: ''; width: .55rem; height: .55rem; background: currentColor; border-radius: 50% }
+.intro { margin-block: 1.3rem 1.8rem; font-size: clamp(1.05rem, 1.6vw, 1.2rem) }
+.scene { width: 100%; max-width: 34rem; justify-self: center }
+.action { display: inline-flex; gap: 1rem; align-items: center; border-radius: 2rem; background: var(--green); color: white; padding: .8rem 1.5rem; text-decoration: none }
+.action:hover { background: #094638; color: white }
+.action span { font-size: 1.25rem; line-height: 1 }
+.languages { font-size: .9rem; margin-top: 1.25rem }
+.services { border-top: 1px solid var(--line); padding-block: 2.8rem 4rem }
+.grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8%; row-gap: 2rem }
+article { border-top: 1px solid var(--line); padding-top: 1.4rem; display: flex; flex-direction: column; align-items: start }
+article p { margin-bottom: 1rem }
+article a { margin-top: auto }
+.freight { background: #103c2f; color: white; padding-block: 3.8rem }
+.freight p { color: #dae8e0 }
+.freight a { color: #abedc7; display: inline-block; margin-top: 1.5rem }
+ol { padding-left: 1.5rem }
+li { padding-left: .5rem }
+li::marker { color: #a7ebc2; font-weight: 650 }
+li + li { margin-top: 1.5rem }
+li h3 { font-size: 1.15rem; margin-bottom: .3rem }
+.faq { padding-block: 3.5rem }
+details { border-bottom: 1px solid var(--line) }
+summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; cursor: pointer; font-size: 1.12rem; font-weight: 650; padding-block: 1.1rem }
+summary::-webkit-details-marker { display: none }
+summary::after { content: '+'; color: var(--green); font-size: 1.6rem; line-height: 1 }
+details[open] summary::after { content: '−' }
+details p { max-width: 78ch; padding-bottom: 1.4rem }
+.contact { justify-content: space-between; padding: clamp(1.25rem, 4vw, 3.5rem); background: #eeeadd; border-radius: 1.5rem }
+.contact div { max-width: min(60ch, 100%) }
+.contact h2 { margin-bottom: .7rem }
+footer { padding-block: 2.5rem; font-size: .9rem }
+footer strong { margin-right: auto }
+@media (max-width: 800px) {
+  .hero, .grid { grid-template-columns: 1fr; gap: 1.8rem }
+  .hero, .freight, .faq, .services { padding-block: 2.25rem }
+  .scene { max-width: 23rem }
+  h1 { font-size: clamp(2.3rem, 8.8vw, 3.4rem) }
+  footer strong { width: 100% }
+  header, nav, footer { gap: .9rem }
+  .actions { gap: 1rem }
+}
+@media (max-width: 470px) {
+  .brand { font-size: 1.12rem }
+  nav { gap: .7rem; font-size: .82rem }
+  header { gap: .2rem; padding-block: .8rem }
+  .actions, footer { flex-direction: column; align-items: flex-start }
+}
